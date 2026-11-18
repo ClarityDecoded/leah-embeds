@@ -82,19 +82,13 @@
     },
     {
       "name": "Your Story of Change Program",
-      "description": "A six-week live online experience for making sense of transition — finding your footing and moving forward with more clarity, creativity, and support. Join Session 2, Session 1, or both.",
+      "description": "A six-week live online experience for making sense of transition — finding your footing and moving forward with more clarity, creativity, and support. Join Session 1.",
       "image": {
         "src": "https://claritydecoded.github.io/leah-embeds/img/your-story-of-change-square.png",
         "alt": "Your Story of Change Program"
       },
       "ctaLabel": "Learn More",
       "occurrences": [
-        {
-          "date": "2026-11-17",
-          "label": "Session 2 · Change in the World",
-          "sublabel": "6 weeks · Tuesdays 11am–1pm PST · live online",
-          "url": "https://thelittlebookofchange.com/program"
-        },
         {
           "date": "2027-01-12",
           "label": "Session 1 · Change from Within",
