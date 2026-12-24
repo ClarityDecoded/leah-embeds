@@ -4,7 +4,7 @@
 > update "Current state" / "Known issues / watch list" as needed and add a dated
 > entry to the top of the Change log. Keep it short and factual.
 
-_Last updated: 2026-08-04_
+_Last updated: 2026-12-24_
 
 ## What this is
 Content host for the Framer embeds on schoolforsacredstorytelling.com. Framer
@@ -52,6 +52,10 @@ See `README.md` (full workflow) and `CLAUDE.md` (rules).
   `<style>` (per-block head styles + image cap).
 
 ## Change log (newest first)
+- **2026-12-24** — Luminary Circles dates updated (`source/luminaries.html`):
+  Wednesdays 5-7pm Pacific on Zoom; Feb 10, 17, 24, Mar 17, 24, 31, Apr 7, 14.
+  Removed the old Aug/Oct dates, "scheduled before August 8th", and the 11am-1pm
+  lines (x2). Closing line now reads "Registration open December 26 - January 15."
 - **2026-08-04** — Fixed the "footer appears first, then the embed loads and
   shoves it down" flash on the embed pages (Soul Stories et al.), reported on all
   devices. `loader.js` now reserves the embed's vertical height BEFORE the blocks
