@@ -52,6 +52,8 @@ See `README.md` (full workflow) and `CLAUDE.md` (rules).
   `<style>` (per-block head styles + image cap).
 
 ## Change log (newest first)
+- **2026-12-24** — Myth, Magic & Medicine moved: `events-data.json` entry now shows
+  "New date coming soon" (custom date text) with no register button; Jan 17 removed.
 - **2026-12-24** — Luminary Circles dates updated (`source/luminaries.html`):
   Wednesdays 5-7pm Pacific on Zoom; Feb 10, 17, 24, Mar 17, 24, 31, Apr 7, 14.
   Removed the old Aug/Oct dates, "scheduled before August 8th", and the 11am-1pm
