@@ -1,7 +1,20 @@
 {
   "_README": "SINGLE SOURCE OF TRUTH for the School for Sacred Storytelling /events page. Edit this file, commit, push to ClarityDecoded/leah-embeds. The Framer page reads it live within a minute. Dates are YYYY-MM-DD (local). Past occurrences and events past 'hideAfter' drop off automatically. See EVENTS-README.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "events": [
+    {
+      "name": "Change Your Story, Change Your Life",
+      "description": "A 1-day New Year retreat — a creative intensive in engaging story as a healing art, to help you navigate these times as a Sacred Storyteller.",
+      "start": "2027-01-10",
+      "timeText": "10am–6pm",
+      "hideAfter": "2027-01-11",
+      "image": {
+        "src": "https://claritydecoded.github.io/leah-embeds/img/change-your-story-square.png",
+        "alt": "Change Your Story, Change Your Life"
+      },
+      "registerNowUrl": "https://schoolforsacredstorytelling.com/change",
+      "ctaLabel": "Learn More"
+    },
     {
       "name": "Gatherings for Change",
       "description": "A Sacred Storytelling Tour — an evening of stories, song, and reflection that carries The Little Book of Change off the page and into the room.",
@@ -96,19 +109,6 @@
           "url": "https://thelittlebookofchange.com/program"
         }
       ]
-    },
-    {
-      "name": "Change Your Story, Change Your Life",
-      "description": "A 1-day New Year retreat — a creative intensive in engaging story as a healing art, to help you navigate these times as a Sacred Storyteller.",
-      "start": "2027-01-10",
-      "timeText": "10am–6pm",
-      "hideAfter": "2027-01-11",
-      "image": {
-        "src": "https://claritydecoded.github.io/leah-embeds/img/change-your-story-square.png",
-        "alt": "Change Your Story, Change Your Life"
-      },
-      "registerNowUrl": "https://schoolforsacredstorytelling.com/change",
-      "ctaLabel": "Learn More"
     },
     {
       "name": "Deep Story",

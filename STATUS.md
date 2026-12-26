@@ -4,7 +4,7 @@
 > update "Current state" / "Known issues / watch list" as needed and add a dated
 > entry to the top of the Change log. Keep it short and factual.
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-26_
 
 ## What this is
 Content host for the Framer embeds on schoolforsacredstorytelling.com. Framer
@@ -52,6 +52,7 @@ See `README.md` (full workflow) and `CLAUDE.md` (rules).
   `<style>` (per-block head styles + image cap).
 
 ## Change log (newest first)
+- **2026-12-26** — Soul Stories: added a top "Open My Story" button under the hero (same Simplero link as the closing one). Events: Jan 10 retreat moved to the top of `events-data.json`.
 - **2026-12-24** — Myth, Magic & Medicine moved: `events-data.json` entry now shows
   "New date coming soon" (custom date text) with no register button; Jan 17 removed.
 - **2026-12-24** — Luminary Circles dates updated (`source/luminaries.html`):
