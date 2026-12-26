@@ -94,23 +94,6 @@
       ]
     },
     {
-      "name": "Your Story of Change Program",
-      "description": "A six-week live online experience for making sense of transition — finding your footing and moving forward with more clarity, creativity, and support. Join Session 1.",
-      "image": {
-        "src": "https://claritydecoded.github.io/leah-embeds/img/your-story-of-change-square.png",
-        "alt": "Your Story of Change Program"
-      },
-      "ctaLabel": "Learn More",
-      "occurrences": [
-        {
-          "date": "2027-01-12",
-          "label": "Session 1 · Change from Within",
-          "sublabel": "6 weeks · Tuesdays 3–5pm PST · live online",
-          "url": "https://thelittlebookofchange.com/program"
-        }
-      ]
-    },
-    {
       "name": "Deep Story",
       "description": "An intimate storytelling sanctuary for up to six people — a place to complete your stories: to publish, to perform, or simply for the pleasure of sharing.",
       "start": "2027-01-15",
